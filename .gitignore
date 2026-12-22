@@ -1,0 +1,6 @@
+windows/bin/
+.build/
+*.zip
+*.app
+.DS_Store
+Thumbs.db
